@@ -1,0 +1,6 @@
+usr/lib/leonor/core
+usr/lib/leonor/ui
+usr/lib/leonor/main.py
+usr/lib/leonor/deepseek_client.py
+usr/bin/leonor
+debian/leonor.desktop usr/share/applications

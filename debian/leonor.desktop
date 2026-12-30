@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Leonor
+GenericName=GNU/Linux Audio Optimizer
+Comment=Optimiza GNU/Linux para audio en tiempo real, gestiona software de audio y enruta PipeWire
+Exec=leonor
+Icon=audio-card
+Terminal=false
+Categories=Audio;AudioVideo;System;
+Keywords=audio;pipewire;jack;proaudio;music;leonor;
+StartupNotify=true

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leonor"
+version = "1.0.0"
+description = "Leonor — GNU/Linux Audio Optimizer: optimizador de audio en tiempo real, gestor de software y enrutador de PipeWire, con asistencia DeepSeek."
+readme = "README.md"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "Vicente" }]
+requires-python = ">=3.9"
+
+[project.scripts]
+leonor = "main:main"
+
+[tool.setuptools]
+packages = ["core", "ui"]
+py-modules = ["deepseek_client", "main"]

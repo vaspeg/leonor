@@ -1,0 +1,35 @@
+Source: leonor
+Section: sound
+Priority: optional
+Maintainer: Vicente <vaspeg@pm.me>
+Build-Depends: debhelper-compat (= 13), python3
+Standards-Version: 4.6.2
+Homepage: https://github.com/vaspeg/leonor
+Vcs-Browser: https://github.com/vaspeg/leonor
+Vcs-Git: https://github.com/vaspeg/leonor.git
+
+Package: leonor
+Architecture: all
+Depends: ${python3:Depends},
+         ${misc:Depends},
+         python3-gi,
+         gir1.2-gtk-4.0,
+         gir1.2-adw-1,
+         pipewire,
+         wireplumber,
+         pipewire-bin,
+         polkitd,
+         pkexec
+Recommends: libspa-0.2-jack, python3-openai, polkit-kde-agent-1 | lxpolkit | lxqt-policykit | mate-polkit
+Suggests: linux-image-rt-amd64, rtirq-init
+Description: Optimizador de audio en tiempo real para GNU/Linux
+ Aplicación de escritorio ligera (GTK4 + Libadwaita) para músicos e
+ ingenieros de sonido en Debian y derivadas. Proporciona:
+  * Semáforo de estado de optimización del sistema (grupos, límites,
+    kernel de baja latencia e IRQs).
+  * Optimización reversible con escalado de privilegios vía pkexec.
+  * Gestor de software (eliminación de bloatware e instalación de un
+    catálogo curado de audio).
+  * Configuración persistente de PipeWire (sample rate y quantum).
+  * Enrutador/patchbay visual de PipeWire con escenas.
+  * Asistencia inteligente mediante la API de DeepSeek.

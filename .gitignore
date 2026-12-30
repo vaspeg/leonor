@@ -1,0 +1,19 @@
+# Artefactos de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Artefactos de empaquetado
+dist/
+pkgroot/
+*.deb
+*.build
+*.changes
+debian/leonor/
+debian/.debhelper/
+debian/files
+
+# Configuración local y logs
+.local/

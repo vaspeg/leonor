@@ -1,0 +1,10 @@
+leonor (1.0.0-1) unstable; urgency=medium
+
+  * Versión inicial.
+  * Estación de optimización del sistema con semáforo de estado.
+  * Gestor de software (bloatware y catálogo de audio).
+  * Configuración persistente de PipeWire.
+  * Enrutador/patchbay de PipeWire con escenas.
+  * Asistencia inteligente con la API de DeepSeek.
+
+ -- Vicente <vaspeg@pm.me>  Mon, 15 Dec 2026 00:00:00 +0000

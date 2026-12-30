@@ -1,0 +1,19 @@
+#!/usr/bin/make -f
+# -*- makefile -*-
+# Reglas de empaquetado. Como esta aplicación no necesita compilación,
+# delegamos en dh para que realice la instalación estándar.
+%:
+	dh $@
+
+# Instalamos el paquete Python en /usr/lib/leonor y dejamos el
+# script ejecutable en /usr/bin.
+override_dh_auto_install:
+	mkdir -p $(CURDIR)/debian/leonor/usr/lib/leonor
+	cp -r $(CURDIR)/core $(CURDIR)/debian/leonor/usr/lib/leonor/
+	cp -r $(CURDIR)/ui $(CURDIR)/debian/leonor/usr/lib/leonor/
+	cp $(CURDIR)/main.py $(CURDIR)/debian/leonor/usr/lib/leonor/
+	cp $(CURDIR)/deepseek_client.py $(CURDIR)/debian/leonor/usr/lib/leonor/
+	mkdir -p $(CURDIR)/debian/leonor/usr/bin
+	printf '#!/bin/sh\nexec python3 /usr/lib/leonor/main.py "$$@"\n' \
+		> $(CURDIR)/debian/leonor/usr/bin/leonor
+	chmod 755 $(CURDIR)/debian/leonor/usr/bin/leonor
